@@ -74,7 +74,7 @@ PLDroidCameraStreaming 是一个适用于 Android 的 RTMP 直播推流 SDK，�
 ## 3.2 前置条件
 
 - 已注册七牛账号
-- 通过 pili@qiniu.com 申请并已开通直播权限（portal 地址）
+- 通过[官网](https://portal.qiniu.com)申请并已开通直播权限
 
 <a name="3.3"></a>
 ## 3.3 混淆
