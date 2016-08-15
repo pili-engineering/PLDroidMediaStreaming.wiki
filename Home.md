@@ -90,7 +90,7 @@ PLDroidMediaStreaming 是一个适用于 Android 的 RTMP 直播推流 SDK，可
 
 ### v2.0.0 Beta
 从 [v2.0.0 Beta](https://github.com/pili-engineering/PLDroidMediaStreaming/releases/tag/v2.0.0-beta) 开始，SDK 由 PLDroidCameraStreaming 更名为 PLDroidMediaStreaming，将会提供更丰富的功能接口。有如下重大更新：
-- 新增 `MediaStreamingManager`，`CameraStreamingManager` 被废弃
+- 新增 `MediaStreamingManager`，废弃 `CameraStreamingManager` 且不再被维护
 - 新增一些辅助类并废弃相关的类
   - 新增 `StreamingStateChangedListener`，并废弃 `CameraStreamingManager#StreamingStateListener`
   - 新增 `StreamingState`，并废弃 `CameraStreamingManager#STATE`
