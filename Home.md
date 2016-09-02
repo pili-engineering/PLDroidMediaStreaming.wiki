@@ -88,6 +88,24 @@ PLDroidMediaStreaming 是一个适用于 Android 的 RTMP 直播推流 SDK，可
 <a name="3.4"></a>
 ## 3.4 版本升级须知
 
+### v2.0.1
+从 [v2.0.1](https://github.com/pili-engineering/PLDroidMediaStreaming/releases/tag/v2.0.1) 开始：
+
+- 须在宿主项目中的 build.gradle 中加入如下语句：
+
+```
+dependencies {
+    ...
+    compile 'com.qiniu:happy-dns:0.2.+'
+    compile 'com.qiniu.pili:pili-android-qos:0.8.+'
+    ...
+}
+```
+
+- 废弃的 `StreamingPreviewCallback#onPreviewFrame(byte[] bytes, Camera camera)` 被删掉，可使用 `StreamingPreviewCallback#onPreviewFrame(byte[] bytes, int width, int height)`
+
+- `AudioSourceCallback#onAudioSourceAvailable(ByteBuffer byteBuffer, int size, boolean eof)` 接口回调中增加时间戳信息，更改为 `AudioSourceCallback#onAudioSourceAvailable(ByteBuffer byteBuffer, int size, long tsInNanoTime, boolean eof)`
+
 ### v2.0.0 Beta
 从 [v2.0.0 Beta](https://github.com/pili-engineering/PLDroidMediaStreaming/releases/tag/v2.0.0-beta) 开始，SDK 由 PLDroidCameraStreaming 更名为 PLDroidMediaStreaming，将会提供更丰富的功能接口。有如下重大更新：
 - 新增 `MediaStreamingManager`，废弃 `CameraStreamingManager` 且不再被维护
