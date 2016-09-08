@@ -26,3 +26,4 @@
 	 - 6.3 [丢帧策略](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki/6-%E7%9F%A5%E8%AF%86%E8%A1%A5%E5%85%85%E4%B8%8E%E5%BB%BA%E8%AE%AE#6.3)
 - 7 [API查询](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki/7-API%E5%8F%82%E8%80%83#7)
 - 8 [历史记录](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki/8-%E5%8E%86%E5%8F%B2%E8%AE%B0%E5%BD%95#8)
+- 附录：[机型适配](https://github.com/pili-engineering/PLDroidMediaStreaming/wiki/%E9%99%84%E5%BD%95%EF%BC%9A%E6%9C%BA%E5%9E%8B%E9%80%82%E9%85%8D)
