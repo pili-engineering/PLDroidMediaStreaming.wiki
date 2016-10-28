@@ -88,6 +88,40 @@ PLDroidMediaStreaming 是一个适用于 Android 的 RTMP 直播推流 SDK，可
 <a name="3.4"></a>
 ## 3.4 版本升级须知
 
+### v2.1.0
+- 使用录屏功能前，须要在 AndroidManifest.xml 中注册 SDK 内置的 Activity：
+
+```
+<activity
+        android:name="com.qiniu.pili.droid.streaming.screen.ScreenCaptureRequestActivity"
+        android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+</activity>
+```
+
+- pili-android-qos 最新版本为 0.8.13
+
+- 更新 `StreamingPreviewCallback#onPreviewFrame`
+
+```
+StreamingPreviewCallback#onPreviewFrame(byte[] data, int width, int height)
+
+调整为
+
+/**
+* Called if the {@link StreamingPreviewCallback} registered.
+*
+* @param data the contents of the preview frame in fmt format
+* @param width the width of the frame
+* @param height the height of the frame
+* @param rotation set the clockwise rotation of frame in degrees to achieve the same effect of preview display.
+* @param fmt the format of the frame. See also {@link com.qiniu.pili.droid.streaming.av.common.PLFourCC}
+* @param tsInNanoTime the timestamp of the frame
+*
+* */
+boolean StreamingPreviewCallback#onPreviewFrame(byte[] data, int width, int height, int rotation, int fmt, long tsInNanoTime);
+
+```
+
 ### v2.0.1
 从 [v2.0.1](https://github.com/pili-engineering/PLDroidMediaStreaming/releases/tag/v2.0.1) 开始：
 
