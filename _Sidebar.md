@@ -20,6 +20,7 @@
 	- 5.4 [水印设置](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki/5-%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8#5.4)
 	- 5.5 [核心类 CameraStreamingManager](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki/5-%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8#5.5)
 	- 5.6 [视频滤镜渲染](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki/5-%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8#5.6)
+	- 5.7 [录屏](https://github.com/pili-engineering/PLDroidMediaStreaming/wiki/5-%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8#57-%E5%BD%95%E5%B1%8F)
 - 6 [知识补充与建议](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki/6-%E7%9F%A5%E8%AF%86%E8%A1%A5%E5%85%85%E4%B8%8E%E5%BB%BA%E8%AE%AE#6)
 	 - 6.1 [码率、fps、分辨率对清晰度及流畅度的影响](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki/6-%E7%9F%A5%E8%AF%86%E8%A1%A5%E5%85%85%E4%B8%8E%E5%BB%BA%E8%AE%AE#6.1)
 	 - 6.2 [网络异常处理](https://github.com/pili-engineering/PLDroidCameraStreaming/wiki/6-%E7%9F%A5%E8%AF%86%E8%A1%A5%E5%85%85%E4%B8%8E%E5%BB%BA%E8%AE%AE#6.2)
