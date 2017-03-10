@@ -92,6 +92,15 @@ PLDroidMediaStreaming 是一个适用于 Android 的 RTMP 直播推流 SDK，可
 <a name="3.4"></a>
 ## 3.4 版本升级须知
 
+### v2.1.2
+- 从 v2.1.2 版本开始，须要在 AndroidManifest.xml 中添加如下权限
+
+```
+<uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+<uses-permission android:name="android.permission.READ_PHONE_STATE" />
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+```
+
 ### v2.1.0
 - 使用录屏功能前，须要在 AndroidManifest.xml 中注册 SDK 内置的 Activity：
 
