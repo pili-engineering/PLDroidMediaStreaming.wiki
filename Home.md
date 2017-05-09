@@ -15,6 +15,8 @@ PLDroidMediaStreaming 是一个适用于 Android 的 RTMP 直播推流 SDK，可
 | 前后置摄像头，以及动态切换 | | v1.2.0(+) |
 | 录屏 | | v2.1.0(+) |
 | 外部数据源支持 | | v2.1.0(+) |
+| 后台推流 | | v2.2.0(+) |
+| 支持双声道立体声 | | v2.2.0(+) |
 | 自动手动对焦| | v1.1.0(+) |
 | 手动对焦|| v1.5.0(+) |
 | 支持美颜 || v1.7.0(+) |
@@ -55,6 +57,8 @@ PLDroidMediaStreaming 是一个适用于 Android 的 RTMP 直播推流 SDK，可
 - 支持动态更改 Encoding Orientation
 - 支持动态切换横竖屏
 - 支持蓝牙麦克风
+- 支持后台推流
+- 支持双声道立体声
 - 支持 ARM, ARMv7a, ARM64v8a, X86 主流芯片体系架构
 
 <a name="2"></a>
@@ -91,6 +95,17 @@ PLDroidMediaStreaming 是一个适用于 Android 的 RTMP 直播推流 SDK，可
 
 <a name="3.4"></a>
 ## 3.4 版本升级须知
+
+### v2.2.0
+- 从 v2.2.0 版本开始，须要在  build.gradle 中删除 QoS 依赖
+
+```
+dependencies {
+    ...
+    compile 'com.qiniu.pili:pili-android-qos:0.8.+'
+    ...
+}
+```
 
 ### v2.1.2
 - 从 v2.1.2 版本开始，须要在 AndroidManifest.xml 中添加如下权限
