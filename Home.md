@@ -47,7 +47,7 @@ PLDroidMediaStreaming 是一个适用于 Android 的 RTMP 直播推流 SDK，可
 - 支持前后置摄像头，以及动态切换
 - 支持自动对焦
 - 支持手动对焦
-- 支持水印
+- 支持动态水印
 - 支持美颜，以及调节磨皮、美白、红润效果
 - 支持 Encoding Mirror 设置
 - 支持 Zoom 操作
@@ -61,6 +61,7 @@ PLDroidMediaStreaming 是一个适用于 Android 的 RTMP 直播推流 SDK，可
 - 支持后台推流
 - 支持双声道立体声
 - 支持混音和返听
+- 支持 QUIC 推流
 - 支持 ARM, ARMv7a, ARM64v8a, X86 主流芯片体系架构
 
 <a name="2"></a>
@@ -97,6 +98,10 @@ PLDroidMediaStreaming 是一个适用于 Android 的 RTMP 直播推流 SDK，可
 
 <a name="3.4"></a>
 ## 3.4 版本升级须知
+
+### v2.3.0
+- 从 v2.3.0 版本开始，增加 libpldroid_streaming_puic.so 库
+- libpldroid_streaming_core.so 依赖于 libpldroid_streaming_puic.so，无论是否启用 QUIC 推流，都需要包含 libpldroid_streaming_puic.so 库
 
 ### v2.2.1
 - 从 v2.2.1 版本开始，删掉废弃的 `CameraSourceImproved` 相关接口
